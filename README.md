@@ -1,38 +1,76 @@
-### Hi there I'm Rishab. <img src="https://sdk.bitmoji.com/render/panel/5e845383-93bc-40c1-bdde-3574c1b7c810-19c844ca-a605-4a0c-85d3-16b5bdeb8f78-v1.png?transparent=1&palette=1" align="centre" width="300" height="300">
-<img align="centre" alt="GIF" src="https://media.giphy.com/media/IcZhFmufozDCij3p22/source.gif" width="1000" height="640" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" width="100%" alt="Rishab Chakrabarti, Data and AI Engineer. A pixel salt shaker pours salt beside the name; a guitar and a bouncing football stand on the right.">
+</picture>
 
- Computer Engineering undergraduate (2024) with a keen interest in Artificial Intelligence and Machine Learning.
- Love Playing the Guitar 🎸 
- Strong operations professional with a Bachelor's degree focused in Computer Science from Thapar Institute of Engineering and Technology.
- Manchester United Fan 
+Hi, I'm Rishab, a Data and AI Engineer at Adobe in Bengaluru, India. I build AI agents that do real work, and the data pipelines and checks that keep them honest.
 
+## What I work on
 
+At Adobe, since 2024:
 
-Here are some ideas to get you started:
+- **AI agents** that plan a job, write the code for it, run it, and repair it when it fails
+- **Checks for AI answers** that catch made-up facts before anyone reads them
+- **Test data made with AI**, at very large scale
+- **Data pipelines** on AWS that move and protect large, sensitive datasets
 
-- 🔭 I’m currently working on Machine Learning 
-- 🌱 I’m currently learning Machine Learning and Data Structures Algorithms
-- 👯 I’m looking to collaborate on open source projects
-- 💬 Ask me about Artificial Intelligence🧠,Football⚽and Guitar 🎸
-- 📫 How to reach me: rishab.chakrabarti@gmail.com
-- ⚡ Fun fact: Its hard being a United Fan all these years 
+## What I've built
 
-### Languages and Tools
-<a ><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="Python" width="40" height="40"/></a>
-<a ><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
-<a ><img src="https://raw.githubusercontent.com/devicons/devicon/9f4f5cdb393299a81125eb5127929ea7bfe42889/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
-<a ><img src="https://raw.githubusercontent.com/devicons/devicon/9f4f5cdb393299a81125eb5127929ea7bfe42889/icons/dart/dart-original-wordmark.svg" alt="Dart" width="40" height="40"/></a>
-<a ><img src="https://raw.githubusercontent.com/devicons/devicon/9f4f5cdb393299a81125eb5127929ea7bfe42889/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/></a>
-<a ><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/></a>
+### [Hivemind](https://github.com/TheSaltisHere/Hivemind)
 
+A free, open source mod for the Claude desktop app. A side panel shows what Claude and its agents are doing, and a pixel pet acts it out: it jumps hurdles while your tests run.
 
+[![Hivemind in the Claude desktop app: the pet jumps hurdles during a test run while the side panel shows the agents, the limits and the cost](https://raw.githubusercontent.com/TheSaltisHere/Hivemind/main/docs/demo.webp)](https://github.com/TheSaltisHere/Hivemind)
 
-## Connect with me:
-<a href="https://www.linkedin.com/in/rishab-chakrabarti-a009951b7/"><img src="https://github.com/aritraroy/social-icons/blob/master/linkedin-icon.png?raw=true" width="50"></a>
-<a href="https://www.instagram.com/_rishab.8/"><img src="https://github.com/aritraroy/social-icons/blob/master/instagram-icon.png?raw=true" width="50"></a>
-<a href="https://twitter.com/_TheSaltisHere_"><img src="https://github.com/aritraroy/social-icons/blob/master/twitter-icon.png" width="50"></a>
-<a href="https://www.youtube.com/channel/UCkHDudzuPJnQtKtRB53QtEA"><img src="https://camo.githubusercontent.com/d54e97f5edde790381f7e62b217410df33e066a0dc8f692f2fc6b25fc1768b0c/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f796f75747562652e737667" width="45"></a>
+*An unofficial fan project, not made or endorsed by Anthropic.*
 
-[![Rishab's GitHub stats](https://github-readme-stats.vercel.app/api?username=TheSaltisHere&show_icons=true&theme=radical)
+### [GraphCura](https://graphcura.com)
 
+Upload your medical records once, then ask about them in plain words. A team of AI agents reads the reports and prescriptions, finds the answer, and shows which document it came from. `Next.js` `FastAPI` `LangGraph` `Pinecone` `Neo4j`
 
+### Voice Data Engineer
+
+Say what you want to know about a data file. It loads the file, writes the SQL and draws the chart. `Python` `DuckDB` `MCP` `Streamlit`
+
+### [OmnimorphAI](https://omnimorph-site.vercel.app)
+
+A startup where I was a founding engineer. I helped build the backend for its AI speech, image and video tools, used through a Discord bot. `TypeScript` `Python` `Azure`
+
+## Where I've worked
+
+| When | Role | Where |
+| --- | --- | --- |
+| 2024 to now | Data and AI Engineer | Adobe |
+| 2024 | Founding Engineer | OmnimorphAI |
+| 2024 | AI Software Engineer Intern | Brance |
+| 2023 | AI Prompt Engineer | Soul AI |
+| 2023 | Data Engineering Intern | Adobe |
+| 2022 to 2023 | Research Intern, language models for conversations | Samsung PRISM |
+| 2022 | Data Science Intern | Stellapps |
+
+## What I work with
+
+| Area | Tools |
+| --- | --- |
+| **AI agents** | LangGraph, LangChain, Strands, MCP, Amazon Bedrock, Azure OpenAI |
+| **Search and evaluation** | RAG, knowledge graphs, reranking, LLM evaluation, guardrails |
+| **Machine learning** | PyTorch, Hugging Face, scikit-learn |
+| **Data** | PySpark, Airflow, AWS Glue, Databricks, Redshift, PostgreSQL, Neo4j, Pinecone |
+| **Code** | Python, SQL, TypeScript, FastAPI, React, Next.js |
+| **Cloud** | AWS, Azure, Docker, GitHub Actions |
+
+## Education and certificates
+
+- **B.E. in Computer Engineering**, Thapar Institute of Engineering and Technology, 2024
+- **AWS Certified Developer**, Associate
+- **Databricks Certified Data Engineer**, Associate
+
+Student projects: [stock prices](https://github.com/TheSaltisHere/Stock-Market-Prediction) · [fake news](https://github.com/TheSaltisHere/Fake-News-Detector) · [kidney disease](https://github.com/TheSaltisHere/Kidney-Disease-Prediction) · [movie dashboard](https://github.com/TheSaltisHere/IMDB-Dashboard)
+
+## Away from the keyboard
+
+I play the guitar 🎸 and support Manchester United ⚽. The guitar is easier.
+
+## Say hello
+
+[LinkedIn](https://www.linkedin.com/in/rishab-chakrabarti/) · [X](https://x.com/_TheSaltisHere_) · [YouTube](https://www.youtube.com/channel/UCkHDudzuPJnQtKtRB53QtEA) · [Instagram](https://www.instagram.com/_rishab.8/) · [Email](mailto:rishab.chakrabarti@gmail.com)
